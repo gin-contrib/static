@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	github.com/elazarl/go-bindata-assetfs v1.0.1
 	github.com/gin-contrib/static v1.1.6
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 )
 
 require (
